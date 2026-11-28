@@ -141,6 +141,133 @@ ol li {
 }
 
 
+/* Lab header */
+.lab-header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #27394e;
+    color: #f7f1e8;
+    box-shadow: 0 3px 5px rgb(0 0 0 / 17%);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    padding: 32px clamp(14px, 7vw, 52px) 14px;
+    text-align: center;
+}
+
+.lab-header-scene {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.lab-header-landscape {
+    position: absolute;
+    inset: auto 0 0;
+}
+
+.lab-header-landscape img {
+    display: block;
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(to bottom, transparent 67%, #000 82%),
+        linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+    mask-composite: intersect;
+}
+
+.lab-header-landscape::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 16.8% 87.4%, #ffd69c80 0 .75px, #eab36b28 1.7px, transparent 4.5px),
+        radial-gradient(circle at 19% 89%, #f6c48353 0 .65px, #eab36b19 1.5px, transparent 3.6px),
+        radial-gradient(circle at 78.2% 88.6%, #f6c48362 0 .7px, #eab36b20 1.6px, transparent 4px),
+        radial-gradient(circle at 79.9% 86.9%, #ffd69c75 0 .75px, #eab36b27 1.7px, transparent 4.5px);
+}
+
+.lab-header-snow span {
+    position: absolute;
+    color: #dae8f3;
+    font: 400 12px/1 "Apple Symbols", "Segoe UI Symbol", "Noto Sans Symbols 2", sans-serif;
+    font-variant-emoji: text;
+    opacity: .45;
+}
+
+.lab-header-snow span:nth-child(1) { top: 15%; left: 5%; font-size: 15px; transform: rotate(-12deg); }
+.lab-header-snow span:nth-child(2) { top: 48%; left: 2.5%; font-size: 8px; }
+.lab-header-snow span:nth-child(3) { bottom: 15%; left: 13%; }
+.lab-header-snow span:nth-child(4) { top: 18%; right: 6%; font-size: 10px; }
+.lab-header-snow span:nth-child(5) { top: 48%; right: 2.5%; font-size: 8px; }
+.lab-header-snow span:nth-child(6) { bottom: 14%; right: 11%; font-size: 15px; transform: rotate(15deg); }
+
+.lab-header h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 4.5vw, 2.375rem);
+    line-height: 1.15;
+    text-wrap: balance;
+}
+
+.lab-header h1 strong {
+    color: #bedaff;
+}
+
+.lab-header-affiliation {
+    margin-top: 6px;
+    color: #d6e0ec;
+    line-height: 1.3;
+}
+
+.lab-header-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 16px;
+}
+
+.lab-header-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #e6d0ad;
+}
+
+.lab-header-nav a span {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    min-width: 88px;
+    min-height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.lab-header-nav a:hover {
+    color: #ffe0a8;
+    text-decoration: none;
+}
+
+.lab-header-nav a[aria-current="page"] span {
+    color: #ffe0a8;
+    background: #e9ae5d36;
+    font-weight: 700;
+}
+
+.lab-header-nav a:focus-visible {
+    outline: 2px solid #f4c883;
+    outline-offset: 2px;
+    border-radius: 999px;
+}
+
+@media (max-width: 540px) {
+    .lab-header-snow span:nth-child(3) { left: 6%; }
+    .lab-header-snow span:nth-child(6) { right: 5%; }
+}
+
 /* Profile section */
 #profile {
     background: linear-gradient(135deg, #fff5f5 0%, #CDDBE0 50%); 
