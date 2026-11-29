@@ -458,24 +458,28 @@ ol li {
 
 .member_internship,
 .member_scholarship {
-  display: block;
   margin-bottom: 4px;
 }
 
 .member_education,
-.member_work {
+.member_work,
+.member_internship,
+.member_scholarship,
+.alum_employer {
   display: flex;
   align-items: flex-start;
 }
 
 .education_icon,
-.work_icon {
+.work_icon,
+.scholarship_icon {
   flex: 0 0 auto;
   margin-right: 0.3em;
 }
 
 .education_details,
-.work_details {
+.work_details,
+.scholarship_details {
   min-width: 0;
 }
 
@@ -498,9 +502,12 @@ ol li {
         margin-left: 20px;
     }
 
+    .alum_degree {
+        display: block;
+    }
+
     .alum_degree,
     .alum_employer {
-        display: block;
         margin-left: 20px;
     }
 }
